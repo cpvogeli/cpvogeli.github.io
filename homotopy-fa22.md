@@ -3,7 +3,7 @@ layout: default
 title: HoMoTOPIESS
 permalink: homotopy/fa22
 ---
-## **Ho**motopy/**Ho**mology, **Mo**del categories, **To**pos theory, and sim**P**licial, **I**nfinity-, and d**E**rived things **S**tudent **S**eminar
+**Ho**motopy/**Ho**mology, **Mo**del categories, **To**pos theory, and sim**P**licial, **I**nfinity-, and d**E**rived things **S**tudent **S**eminar
 
 | __Meeting Time__ | Fridays, 1-2pm |
 | __Meeting Place__ | Malott 532 |

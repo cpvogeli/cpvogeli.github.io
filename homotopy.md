@@ -3,7 +3,7 @@ layout: default
 title: HoMoToPIESS
 permalink: homotopy/
 ---
-## **Ho**motopy/**Ho**mology, **Mo**del categories, **To**pos theory, and sim**P**licial, **I**nfinity-, and d**E**rived things **S**tudent **S**eminar
+**Ho**motopy/**Ho**mology, **Mo**del categories, **To**pos theory, and sim**P**licial, **I**nfinity-, and d**E**rived things **S**tudent **S**eminar
 
 | __Meeting Time__ | Fridays, 11am-12pm |
 | __Meeting Place__ | Malott 310D |
