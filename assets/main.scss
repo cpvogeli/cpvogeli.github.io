@@ -190,7 +190,23 @@ hr::after {
   display: none;
 }
 
-// Prefix the footer username with the GitHub domain.
+// Prefix the footer username with the github domain.
 .site-footer .username::before {
   content: "github.com/";
+}
+
+// Divide the footer evenly between contact information and GitHub.
+@media screen and (min-width: 601px) {
+  .footer-col-1,
+  .footer-col-2 {
+    width: calc(50% - 15px);
+  }
+
+  .footer-col-2 {
+    text-align: right;
+  }
+
+  .footer-col-3 {
+    display: none;
+  }
 }
