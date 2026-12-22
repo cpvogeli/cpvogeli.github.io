@@ -14,6 +14,7 @@ I pronounce my last name as "VOH-guh-lee" in English, but it's really [Swiss Ger
 
 ## Events
 
+January 2027: [AI and Formal Methods](https://thoughtsummits.cornell.edu/summit/ai-and-formal-methods/), Ithaca, NY  
 February 2027: [Equivariant Homotopy and Algebraic K-Theory](https://www.birs.ca/events/2027/5-day-workshops/27w5768), Banff, AB
 
 <!-- ### Past Events -->
@@ -51,11 +52,13 @@ February 2027: [Equivariant Homotopy and Algebraic K-Theory](https://www.birs.ca
 ## Publications
 
 __Cₚ-Mackey functors in Macaulay2__  
-with [Thomas Brazelton](https://tbrazel.github.io/), [David Chan](https://sites.google.com/view/davidchanmath), [Benjamin Mudrak](https://benjaminmudrak.github.io/), [Ben Spitz](https://benspitz.com/), [Chenglu Wang](https://chengluw.github.io/), [Michael Zeng](https://sites.google.com/uw.edu/zengrf/), and [Sasha Zotine](https://sites.google.com/view/szotine/home). *Journal of Software for Algebra and Geometry* (2026).  
+with [Thomas Brazelton](https://tbrazel.github.io/), [David Chan](https://sites.google.com/view/davidchanmath), [Benjamin Mudrak](https://benjaminmudrak.github.io/), [Ben Spitz](https://benspitz.com/), [Chenglu Wang](https://chengluw.github.io/), [Michael Zeng](https://sites.google.com/uw.edu/zengrf/), and [Sasha Zotine](https://sites.google.com/view/szotine/home).  
+*Journal of Software for Algebra and Geometry* (2026).  
 [[arXiv:2509.05456](https://arxiv.org/abs/2509.05456)] [[doi:10.2140/jsag.2026.16.79](https://doi.org/10.2140/jsag.2026.16.79)]
 
 __The Galois-equivariant K-theory of finite fields__  
-with [David Chan](https://sites.google.com/view/davidchanmath). *Proceedings of the London Mathematical Society* (2025).  
+with [David Chan](https://sites.google.com/view/davidchanmath).  
+*Proceedings of the London Mathematical Society* (2025).  
 [[arXiv:2406.19481](https://arxiv.org/abs/2406.19481)] [[doi:10.1112/plms.70012](https://doi.org/10.1112/plms.70012)]
 
 ## Preprints
@@ -87,10 +90,9 @@ with Simon Schmidt and [Moritz Weber](https://www.uni-saarland.de/lehrstuhl/webe
 [__English Translation of tom Dieck's *Faserb&uuml;ndel mit Gruppenoperation*__](assets/pdf/dieck-buendel.pdf)  
 Translation to fulfil the language requirement of the Cornell mathematics graduate program.
 
---- 
+## A puzzle 
 
-__A puzzle: what comes next in the sequence?__  
-2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 60, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, [???](https://oeis.org/A005180)
+__what comes next in the sequence?__ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 60, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, [???](https://oeis.org/A005180)
 
 ---
 
