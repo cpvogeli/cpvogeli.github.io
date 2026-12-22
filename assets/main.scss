@@ -7,6 +7,9 @@ $base-font-family: monospace;
 // Load the theme defaults.
 @import "minima";
 
+// Base vertical spacing on half a line of body text.
+$half-line: 0.75rem;
+
 // Limit the page width to 80 characters.
 .wrapper {
   max-width: 80ch;
@@ -16,6 +19,19 @@ $base-font-family: monospace;
 .page-content {
   padding-top: 0;
   padding-bottom: 0;
+}
+
+// Leave half a line between ordinary content blocks.
+h1, h2, h3, h4, h5, h6,
+p, blockquote, pre, ul, ol, dl, figure, .highlight, hr {
+  margin-bottom: $half-line;
+}
+
+// Separate posts and their main sections by a full line.
+.post-list > li,
+.post-header,
+.post-content {
+  margin-bottom: 2 * $half-line;
 }
 
 // Use body-sized gray text for footer columns and post dates.
@@ -28,7 +44,7 @@ $base-font-family: monospace;
 // Remove the header borders and tighten the top spacing.
 .site-header {
   border: none;
-  padding-top: 0.5rem;
+  padding-top: $half-line;
   min-height: 0;
 }
 
@@ -94,7 +110,7 @@ $base-font-family: monospace;
 .profile-photo {
   float: right;
   width: 20ch;
-  margin: 0 0 1.5rem 2ch;
+  margin: 0 0 (2 * $half-line) 2ch;
 }
 
 // Adjust the portrait on small screens.
@@ -104,12 +120,13 @@ $base-font-family: monospace;
     float: none;
     display: block;
     width: 15ch;
-    margin: 1.5rem auto;
+    margin: (2 * $half-line) auto;
   }
 }
 
 // Align each section heading with its trailing line.
 .page-content h2 {
+  margin-top: 2 * $half-line;
   display: flex;
   align-items: center;
   gap: 1ch;
@@ -118,13 +135,17 @@ $base-font-family: monospace;
   letter-spacing: normal;
 }
 
+// Keep an opening heading close to the header rule.
+.page-content h2:first-child {
+  margin-top: 0;
+}
+
 // Replace the default horizontal border with a text line.
 hr {
   border: none;
   display: flex;
   color: inherit;
   font: inherit;
-  margin-bottom: 15px;
 }
 
 // Clip the line characters to the available width.
@@ -147,10 +168,16 @@ hr::after {
   width: 100%;
 }
 
-// Remove the footer border and top padding.
+// Match the bottom of the page to the space above the header.
 .site-footer {
   border-top: none;
-  padding-top: 0;
+  padding: 0 0 $half-line;
+}
+
+// Let footer padding control the space below the contact details.
+.footer-col,
+.footer-col > :last-child {
+  margin-bottom: 0;
 }
 
 // Hide the repeated site title in the footer.
