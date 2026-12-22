@@ -17,7 +17,7 @@ This semester's topic is __higher categories & higher algebra__.
 | Date | Speaker | Topic |
 | --- | --- | --- |
 | February 5  |  | *Organizational meeting* |
-| February 12 | Kimball | Survey of $$\infty$$-categories |
+| February 12 | Kimball | Survey of ∞-categories |
 | February 19 | Varinderjit | Relative categories & derived functors |
 | February 26 | | *February break* |
 | March 4 | Thea | Simplicial sets & nerves |
@@ -29,7 +29,7 @@ This semester's topic is __higher categories & higher algebra__.
 | April 15 | Chase | Survey of stable homotopy theory |
 | April 22 | Riccardo | Generalized cohomology theories |
 | April 29 | Varinderjit | Loop spaces & operads |
-| May 6 | Chase | $$\mathbb{E}_\infty$$-groups & spectra |
+| May 6 | Chase | E_∞-groups & spectra |
 
 ## Past Semesters
 

@@ -15,7 +15,7 @@ This is the webpage for HoMoToPIESS, an informal seminar for homotopically-minde
 | Date | Speaker | Topic |
 | --- | --- | --- |
 | February 10 | Kimball | The EHP Spectral Sequence |
-| February 17 | Varinderjit | Limits and Colimits in $$\mathbf{CAT}$$ |
+| February 17 | Varinderjit | Limits and Colimits in CAT |
 | February 24 | Chase | Equivariant Cohomology I: Borel Cohomology |
 | March 3 | Chase | Equivariant Cohomology II: Bredon Cohomology |
 | March 10 | Ben | Homotopical Categories I |

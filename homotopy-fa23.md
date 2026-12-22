@@ -15,7 +15,7 @@ This is the webpage for HoMoToPIESS, an informal seminar for homotopically-minde
 | Date | Speaker | Topic |
 | --- | --- | --- |
 | August 30    |  | *Organizational meeting* |
-| September 6  | Chase | Algebraic $$K$$-theory of stable modules |
+| September 6  | Chase | Algebraic K-theory of stable modules |
 | September 13 | Mark | Ordinals as spaces |
 | September 20 | Mark | Ordinals as categories |
 | September 27 | Guanyu | 2-categories |
@@ -27,4 +27,4 @@ This is the webpage for HoMoToPIESS, an informal seminar for homotopically-minde
 | November 8   |  | BUGCAT Practice Talks |
 | November 15  | Mark | Condensed mathematics |
 | November 22  |  | *Thanksgiving break* |
-| November 29  | Isaac | $$A_\infty$$-algebras |
+| November 29  | Isaac | A_∞-algebras |
