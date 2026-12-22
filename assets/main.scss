@@ -1,6 +1,169 @@
 ---
 ---
 
-$base-font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+// Set the monospace font stack before loading Minima.
+$base-font-family: monospace;
 
+// Load the theme defaults.
 @import "minima";
+
+// Limit the page width to 80 characters.
+.wrapper {
+  max-width: 80ch;
+}
+
+// Remove vertical padding around the main content.
+.page-content {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+// Use body-sized gray text for footer columns and post dates.
+.footer-col-wrapper,
+.post-meta {
+  font-size: 1rem;
+  color: #666;
+}
+
+// Remove the header borders and tighten the top spacing.
+.site-header {
+  border: none;
+  padding-top: 0.5rem;
+  min-height: 0;
+}
+
+// Keep the title bold across link states.
+.site-title,
+.site-title:visited {
+  font-size: inherit;
+  font-weight: bold;
+  letter-spacing: normal;
+  color: inherit;
+  line-height: 1.5;
+}
+
+// Match the navigation line height to the title.
+.site-nav {
+  line-height: 1.5;
+}
+
+// Open each navigation link with a bracket.
+.site-nav .page-link::before {
+  content: "[";
+}
+
+// Close each navigation link with a bracket.
+.site-nav .page-link::after {
+  content: "]";
+}
+
+// Keep navigation visible on small screens.
+@media screen and (max-width: 600px) {
+  // Align the links on the right without a menu box.
+  .site-nav {
+    position: static;
+    float: right;
+    background: none;
+    border: none;
+
+    // Hide the menu button.
+    label[for="nav-trigger"] {
+      display: none;
+    }
+
+    // Show the links even when the menu is closed.
+    .trigger {
+      display: block;
+    }
+
+    // Add one character of space before each link.
+    .page-link {
+      display: inline;
+      padding: 0;
+      margin-left: 1ch;
+    }
+
+    // Remove the extra right margin between links.
+    .page-link:not(:last-child) {
+      margin-right: 0;
+    }
+  }
+}
+
+// Float the portrait to the right of the biography.
+.profile-photo {
+  float: right;
+  width: 20ch;
+  margin: 0 0 1.5rem 2ch;
+}
+
+// Adjust the portrait on small screens.
+@media screen and (max-width: 600px) {
+  // Center the smaller portrait above the biography.
+  .profile-photo {
+    float: none;
+    display: block;
+    width: 15ch;
+    margin: 1.5rem auto;
+  }
+}
+
+// Align each section heading with its trailing line.
+.page-content h2 {
+  display: flex;
+  align-items: center;
+  gap: 1ch;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: normal;
+}
+
+// Replace the default horizontal border with a text line.
+hr {
+  border: none;
+  display: flex;
+  color: inherit;
+  font: inherit;
+  margin-bottom: 15px;
+}
+
+// Clip the line characters to the available width.
+.site-header .wrapper::after,
+.site-footer .wrapper::before,
+.page-content h2::after,
+hr::after {
+  content: "────────────────────────────────────────────────────────────────────────────────";
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: normal;
+}
+
+// Clear floats and span the header and footer content width.
+.site-header .wrapper::after,
+.site-footer .wrapper::before {
+  display: block;
+  clear: both;
+  width: 100%;
+}
+
+// Remove the footer border and top padding.
+.site-footer {
+  border-top: none;
+  padding-top: 0;
+}
+
+// Hide the repeated site title in the footer.
+.footer-heading {
+  display: none;
+}
+
+// Hide social icons while keeping their links.
+.site-footer .svg-icon {
+  display: none;
+}
+
+// Prefix the footer username with the GitHub domain.
+.site-footer .username::before {
+  content: "github.com/";
+}

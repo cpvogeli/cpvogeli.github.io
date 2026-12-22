@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<img src="assets/images/picture1.jpg" width="200" style="float: right; padding: 10pt">
+<img class="profile-photo" src="assets/images/picture1.jpg" alt="Chase Vogeli">
 
 I'm a postdoctoral associate in the [Department of Mathematics at Cornell University](https://math.cornell.edu).
 I completed my Ph.D. at Cornell in May 2026 under the supervision of [Inna Zakharevich](https://pi.math.cornell.edu/~zakh).
@@ -12,11 +12,9 @@ My mathematical research centers on algebraic topology, with a particular emphas
 
 I pronounce my last name as "VOH-guh-lee" in English, but it's really [Swiss German](https://en.wiktionary.org/wiki/V%C3%B6geli) in origin.
 
----
-
 ## Events
 
-- February 2027: [Equivariant Homotopy and Algebraic K-Theory](https://www.birs.ca/events/2027/5-day-workshops/27w5768), Banff, AB
+February 2027: [Equivariant Homotopy and Algebraic K-Theory](https://www.birs.ca/events/2027/5-day-workshops/27w5768), Banff, AB
 
 <!-- ### Past Events -->
 <!-- - June 2026: [Machine Computation in Homotopy Theory](https://icerm.brown.edu/program/topical_workshop/tw-26-mch), Providence, RI -->
@@ -50,11 +48,7 @@ I pronounce my last name as "VOH-guh-lee" in English, but it's really [Swiss Ger
 <!-- - June 2022: [Homotopy Theory with Applications to Arithmetic and Geometry](http://www.fields.utoronto.ca/activities/21-22/homotopy), Toronto, ON -->
 <!-- - May 2022: [Cornell Topology Festival](https://e.math.cornell.edu/sites/topology/2022/index_2022.php), Ithaca, NY -->
 
----
-
-## Research
-
-### Publications
+## Publications
 
 __Cₚ-Mackey functors in Macaulay2__  
 with [Thomas Brazelton](https://tbrazel.github.io/), [David Chan](https://sites.google.com/view/davidchanmath), [Benjamin Mudrak](https://benjaminmudrak.github.io/), [Ben Spitz](https://benspitz.com/), [Chenglu Wang](https://chengluw.github.io/), [Michael Zeng](https://sites.google.com/uw.edu/zengrf/), and [Sasha Zotine](https://sites.google.com/view/szotine/home). *Journal of Software for Algebra and Geometry* (2026).  
@@ -64,7 +58,7 @@ __The Galois-equivariant K-theory of finite fields__
 with [David Chan](https://sites.google.com/view/davidchanmath). *Proceedings of the London Mathematical Society* (2025).  
 [[arXiv:2406.19481](https://arxiv.org/abs/2406.19481)] [[doi:10.1112/plms.70012](https://doi.org/10.1112/plms.70012)]
 
-### Preprints
+## Preprints
 
 __Derived induction theory for the K-theory of modular group algebras__  
 [[arXiv:2510.25763](https://arxiv.org/abs/2510.25763)]
@@ -77,29 +71,25 @@ __Uniformly vertex-transitive graphs__
 with Simon Schmidt and [Moritz Weber](https://www.uni-saarland.de/lehrstuhl/weber-moritz.html).  
 [[arXiv:1912.00060](https://arxiv.org/abs/1912.00060)]
 
----
-
 ## Software
 
 <!-- [```MackeyFunctors.jl```](https://github.com/tbrazel/MackeyFunctors.jl): Mackey functors for arbitrary finite groups, built on [OSCAR](https://www.oscar-system.org/) in [Julia](https://julialang.org/) -->
 
-[```BredonHomology.m2```](https://github.com/cpvogeli/BredonHomology): Bredon equivariant homology of simplicial complexes with Cₚ-action in [Macaulay2](https://macaulay2.com/) (*work in progress!*)
+[[BredonHomology.m2](https://github.com/cpvogeli/BredonHomology)] Bredon equivariant homology of simplicial complexes with Cₚ-action in [Macaulay2](https://macaulay2.com/) (*work in progress!*)
 
 <!-- [```tambara.fun```](https://tambara.fun/): database of Tambara functors *(coming soon!)*  
 (with [David Chan](https://sites.google.com/view/davidchanmath), [David Mehrle](https://www.davidmehrle.com/), and [Ben Spitz](https://benspitz.com/)) -->
 
-[```CpMackeyFunctors.m2```](https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/CpMackeyFunctors/html/index.html): homological algebra with Cₚ-Mackey functors in [Macaulay2](https://macaulay2.com/). See the accompanying article above!
+[[CpMackeyFunctors.m2](https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/CpMackeyFunctors/html/index.html)] Homological algebra with Cₚ-Mackey functors in [Macaulay2](https://macaulay2.com/). See the accompanying article above!
 
----
-
-### Expository & Other Writing
+## Expository & Other Writing
 
 [__English Translation of tom Dieck's *Faserb&uuml;ndel mit Gruppenoperation*__](assets/pdf/dieck-buendel.pdf)  
 Translation to fulfil the language requirement of the Cornell mathematics graduate program.
 
----
+--- 
 
-#### __A puzzle: what comes next in the sequence?__  
+__A puzzle: what comes next in the sequence?__  
 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 60, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, [???](https://oeis.org/A005180)
 
 ---
