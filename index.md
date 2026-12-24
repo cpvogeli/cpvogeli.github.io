@@ -52,7 +52,7 @@ February 2027: [Equivariant Homotopy and Algebraic K-Theory](https://www.birs.ca
 ## Publications
 
 __Cₚ-Mackey functors in Macaulay2__  
-with [Thomas Brazelton](https://tbrazel.github.io/), [David Chan](https://sites.google.com/view/davidchanmath), [Benjamin Mudrak](https://benjaminmudrak.github.io/), [Ben Spitz](https://benspitz.com/), [Chenglu Wang](https://chengluw.github.io/), [Michael Zeng](https://sites.google.com/uw.edu/zengrf/), and [Sasha Zotine](https://sites.google.com/view/szotine/home).  
+with [Thomas Brazelton](https://tbrazel.github.io/), [David Chan](https://sites.google.com/view/davidchanmath), [Benjamin Mudrak](https://benjaminmudrak.github.io/), [Ben Spitz](https://benspitz.com/), [Chenglu Wang](https://chengluw.github.io/), [Michael Zeng](https://zengrf.github.io/), and [Sasha Zotine](https://sites.google.com/view/szotine/home).  
 *Journal of Software for Algebra and Geometry* (2026).  
 [[arXiv:2509.05456](https://arxiv.org/abs/2509.05456)] [[doi:10.2140/jsag.2026.16.79](https://doi.org/10.2140/jsag.2026.16.79)]
 
@@ -78,12 +78,12 @@ with Simon Schmidt and [Moritz Weber](https://www.uni-saarland.de/lehrstuhl/webe
 
 <!-- [```MackeyFunctors.jl```](https://github.com/tbrazel/MackeyFunctors.jl): Mackey functors for arbitrary finite groups, built on [OSCAR](https://www.oscar-system.org/) in [Julia](https://julialang.org/) -->
 
-[[BredonHomology.m2](https://github.com/cpvogeli/BredonHomology)] Bredon equivariant homology of simplicial complexes with Cₚ-action in [Macaulay2](https://macaulay2.com/) (*work in progress!*)
+__[[BredonHomology.m2](https://github.com/cpvogeli/BredonHomology)]__ Bredon equivariant homology of simplicial complexes with Cₚ-action in [Macaulay2](https://macaulay2.com/) (*work in progress!*)
 
 <!-- [```tambara.fun```](https://tambara.fun/): database of Tambara functors *(coming soon!)*  
 (with [David Chan](https://sites.google.com/view/davidchanmath), [David Mehrle](https://www.davidmehrle.com/), and [Ben Spitz](https://benspitz.com/)) -->
 
-[[CpMackeyFunctors.m2](https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/CpMackeyFunctors/html/index.html)] Homological algebra with Cₚ-Mackey functors in [Macaulay2](https://macaulay2.com/). See the accompanying article above!
+__[[CpMackeyFunctors.m2](https://macaulay2.com/doc/Macaulay2/share/doc/Macaulay2/CpMackeyFunctors/html/index.html)]__ Homological algebra with Cₚ-Mackey functors in [Macaulay2](https://macaulay2.com/). See the accompanying article above!
 
 ## Expository & Other Writing
 
