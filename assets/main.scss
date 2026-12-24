@@ -1,11 +1,42 @@
 ---
 ---
 
-// Set the monospace font stack before loading Minima.
 $base-font-family: monospace;
+$background-color: #193831;
+$text-color: #f1f1e9;
+$brand-color: #9dd9f3;
+$link-visited-color: #d4b9ed;
+$link-hover-color: #f6dd88;
+$grey-color: #abc2b7;
+$grey-color-light: mix($grey-color, $background-color, 18%);
 
 // Load the theme defaults.
 @import "minima";
+
+.site-nav .page-link {
+  color: $brand-color;
+}
+
+a:visited,
+.site-nav .page-link:visited {
+  color: $link-visited-color;
+}
+
+a:hover,
+a:focus-visible,
+.site-nav .page-link:hover,
+.site-nav .page-link:focus-visible {
+  color: $link-hover-color;
+  text-decoration: underline;
+}
+
+table {
+  color: $text-color;
+}
+
+pre, code {
+  background-color: $background-color;
+}
 
 // Base vertical spacing on half a line of body text.
 $half-line: 0.75rem;
@@ -34,11 +65,11 @@ p, blockquote, pre, ul, ol, dl, figure, .highlight, hr {
   margin-bottom: 2 * $half-line;
 }
 
-// Use body-sized gray text for footer columns and post dates.
+// Use body-sized sage text for footer columns and post dates.
 .footer-col-wrapper,
 .post-meta {
   font-size: 1rem;
-  color: #666;
+  color: $grey-color;
 }
 
 // Remove the header borders and tighten the top spacing.
