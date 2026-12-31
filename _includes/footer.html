@@ -1,0 +1,15 @@
+<footer class="site-footer h-card">
+  <data class="u-url" value="{{ "/" | absolute_url }}"></data>
+
+  <div class="wrapper">
+    <div class="footer-columns">
+      <div>
+        <div class="p-name">{{ site.author | default: site.title | escape }}</div>
+        <div><a class="u-email" href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+      </div>
+      <div>
+        <a href="https://github.com/{{ site.github_username }}">github.com/{{ site.github_username }}</a>
+      </div>
+    </div>
+  </div>
+</footer>

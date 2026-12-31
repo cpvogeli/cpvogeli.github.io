@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+
+    {%- comment -%} List the pages named under header_pages in _config.yml. {%- endcomment -%}
+    {%- assign nav_paths = site.header_pages | compact -%}
+    {%- if nav_paths.size > 0 -%}
+    <nav class="site-nav">
+      {%- for path in nav_paths -%}
+        {%- assign nav_page = site.pages | where: "path", path | first -%}
+        {%- if nav_page.title -%}
+        <a class="page-link" href="{{ nav_page.url | relative_url }}">{{ nav_page.title | escape }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </nav>
+    {%- endif -%}
+  </div>
+</header>

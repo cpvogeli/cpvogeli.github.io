@@ -27,9 +27,12 @@ url: https://cpvogeli.github.io  # the base hostname and protocol for your site,
 github_username: cpvogeli
 
 # Build settings
-theme: minima
+# The layouts, includes, and styles all live in this repository. Setting this to
+# null, rather than removing it, stops GitHub Pages applying its default theme.
+theme: null
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
 
 header_pages:
   -

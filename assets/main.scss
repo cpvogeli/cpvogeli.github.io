@@ -1,153 +1,284 @@
 ---
 ---
 
-$base-font-family: monospace;
 $background-color: #193831;
 $text-color: #f1f1e9;
-$brand-color: #9dd9f3;
+$link-color: #9dd9f3;
 $link-visited-color: #d4b9ed;
 $link-hover-color: #f6dd88;
-$grey-color: #abc2b7;
-$grey-color-light: mix($grey-color, $background-color, 18%);
-
-// Load the theme defaults.
-@import "minima";
-
-.site-nav .page-link {
-  color: $brand-color;
-}
-
-a:visited,
-.site-nav .page-link:visited {
-  color: $link-visited-color;
-}
-
-a:hover,
-a:focus-visible,
-.site-nav .page-link:hover,
-.site-nav .page-link:focus-visible {
-  color: $link-hover-color;
-  text-decoration: underline;
-}
-
-table {
-  color: $text-color;
-}
-
-pre, code {
-  background-color: $background-color;
-}
+$muted-color: #abc2b7;
+$border-color: mix($muted-color, $background-color, 18%);
 
 // Base vertical spacing on half a line of body text.
 $half-line: 0.75rem;
 
-// Limit the page width to 80 characters.
-.wrapper {
-  max-width: 80ch;
+// Space the sides of the page, table cells, and lists in multiples of this.
+$gutter: 15px;
+
+
+// ---- Base elements ----
+
+// Remove the browser's default spacing.
+body, h1, h2, h3, h4, h5, h6,
+p, blockquote, pre, ul, ol, dl, dd, figure, hr {
+  margin: 0;
+  padding: 0;
 }
 
-// Remove vertical padding around the main content.
-.page-content {
-  padding-top: 0;
-  padding-bottom: 0;
+// Stack the header, content, and footer over the full window height.
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font: 1rem/1.5 monospace;
+  font-kerning: normal;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  color: $text-color;
+  background-color: $background-color;
 }
 
 // Leave half a line between ordinary content blocks.
 h1, h2, h3, h4, h5, h6,
-p, blockquote, pre, ul, ol, dl, figure, .highlight, hr {
+p, blockquote, pre, ul, ol, dl, figure, hr {
   margin-bottom: $half-line;
 }
 
-// Separate posts and their main sections by a full line.
-.post-list > li,
-.post-header,
-.post-content {
-  margin-bottom: 2 * $half-line;
-}
-
-// Use body-sized sage text for footer columns and post dates.
-.footer-col-wrapper,
-.post-meta {
-  font-size: 1rem;
-  color: $grey-color;
-}
-
-// Remove the header borders and tighten the top spacing.
-.site-header {
-  border: none;
-  padding-top: $half-line;
-  min-height: 0;
-}
-
-// Keep the title bold across link states.
-.site-title,
-.site-title:visited {
+// Set all text at one size, marking headings by weight alone.
+h1, h2, h3, h4, h5, h6 {
   font-size: inherit;
   font-weight: bold;
-  letter-spacing: normal;
+}
+
+a {
+  color: $link-color;
+  text-decoration: none;
+
+  &:visited {
+    color: $link-visited-color;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: $link-hover-color;
+    text-decoration: underline;
+  }
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+figure > img {
+  display: block;
+}
+
+ul, ol {
+  margin-left: 2 * $gutter;
+}
+
+li > ul,
+li > ol {
+  margin-bottom: 0;
+}
+
+blockquote {
+  padding-left: $gutter;
+  border-left: 4px solid $border-color;
+  color: $muted-color;
+  font-style: italic;
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+}
+
+pre, code {
+  border: 1px solid $border-color;
+  border-radius: 3px;
+  font-size: inherit;
+  background-color: $background-color;
+}
+
+code {
+  padding: 1px 5px;
+}
+
+pre {
+  padding: 8px 12px;
+  overflow-x: auto;
+
+  > code {
+    padding: 1px 0;
+    border: 0;
+  }
+}
+
+table {
+  width: 100%;
+  margin-bottom: 2 * $gutter;
+  border: 1px solid $border-color;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+tr:nth-child(even) {
+  background-color: lighten($border-color, 6%);
+}
+
+th, td {
+  padding: 10px $gutter;
+  border: 1px solid $border-color;
+}
+
+th {
+  background-color: lighten($border-color, 3%);
+  border-color: darken($border-color, 4%);
+  border-bottom-color: darken($border-color, 12%);
+}
+
+
+// ---- Page structure ----
+
+// Limit the page width to 80 characters.
+.wrapper {
+  max-width: 80ch;
+  margin: 0 auto;
+  padding: 0 (2 * $gutter);
+
+  @media screen and (max-width: 800px) {
+    padding: 0 $gutter;
+  }
+
+  // Contain floats, such as the portrait.
+  &::after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}
+
+// Push the footer to the bottom of short pages.
+.page-content {
+  flex: 1;
+}
+
+// Draw horizontal rules as text, clipped to the available width.
+.site-header .wrapper::after,
+.site-footer .wrapper::before,
+.page-content h2::after,
+hr::after {
+  content: "────────────────────────────────────────────────────────────────────────────────";
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: normal;
+}
+
+.site-header .wrapper::after,
+.site-footer .wrapper::before {
+  display: block;
+}
+
+hr {
+  display: flex;
+  border: none;
   color: inherit;
-  line-height: 1.5;
+
+  &::after {
+    flex: 1;
+  }
 }
 
-// Match the navigation line height to the title.
+// Align each section heading with its trailing line.
+.page-content h2 {
+  display: flex;
+  align-items: center;
+  gap: 1ch;
+  margin-top: 2 * $half-line;
+
+  &::after {
+    flex: 1;
+  }
+
+  // Keep an opening heading close to the header rule.
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
+
+// ---- Header and footer ----
+
+.site-header {
+  padding-top: $half-line;
+}
+
+.site-title {
+  float: left;
+  font-weight: bold;
+
+  // Keep the title the same color across link states.
+  &,
+  &:visited {
+    color: inherit;
+  }
+}
+
 .site-nav {
-  line-height: 1.5;
+  float: right;
+  text-align: right;
 }
 
-// Open each navigation link with a bracket.
-.site-nav .page-link::before {
-  content: "[";
-}
+// Enclose each navigation link in brackets.
+.page-link {
+  &::before {
+    content: "[";
+  }
 
-// Close each navigation link with a bracket.
-.site-nav .page-link::after {
-  content: "]";
-}
+  &::after {
+    content: "]";
+  }
 
-// Keep navigation visible on small screens.
-@media screen and (max-width: 600px) {
-  // Align the links on the right without a menu box.
-  .site-nav {
-    position: static;
-    float: right;
-    background: none;
-    border: none;
+  & + & {
+    margin-left: 20px;
+  }
 
-    // Hide the menu button.
-    label[for="nav-trigger"] {
-      display: none;
-    }
-
-    // Show the links even when the menu is closed.
-    .trigger {
-      display: block;
-    }
-
-    // Add one character of space before each link.
-    .page-link {
-      display: inline;
-      padding: 0;
+  // Tighten the links on small screens.
+  @media screen and (max-width: 600px) {
+    &,
+    & + & {
       margin-left: 1ch;
-    }
-
-    // Remove the extra right margin between links.
-    .page-link:not(:last-child) {
-      margin-right: 0;
     }
   }
 }
+
+// Match the bottom of the page to the space above the header.
+.site-footer {
+  padding-bottom: $half-line;
+}
+
+.footer-columns {
+  color: $muted-color;
+
+  // Place the contact details and GitHub link at opposite ends.
+  @media screen and (min-width: 601px) {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+
+// ---- Content ----
 
 // Float the portrait to the right of the biography.
 .profile-photo {
   float: right;
   width: 20ch;
   margin: 0 0 (2 * $half-line) 2ch;
-}
 
-// Adjust the portrait on small screens.
-@media screen and (max-width: 600px) {
-  // Center the smaller portrait above the biography.
-  .profile-photo {
+  // Center a smaller portrait above the biography on small screens.
+  @media screen and (max-width: 600px) {
     float: none;
     display: block;
     width: 15ch;
@@ -155,89 +286,22 @@ p, blockquote, pre, ul, ol, dl, figure, .highlight, hr {
   }
 }
 
-// Align each section heading with its trailing line.
-.page-content h2 {
-  margin-top: 2 * $half-line;
-  display: flex;
-  align-items: center;
-  gap: 1ch;
-  font-size: 1rem;
-  font-weight: bold;
-  letter-spacing: normal;
+.post-list {
+  margin-left: 0;
+  list-style: none;
 }
 
-// Keep an opening heading close to the header rule.
-.page-content h2:first-child {
-  margin-top: 0;
-}
-
-// Replace the default horizontal border with a text line.
-hr {
-  border: none;
-  display: flex;
-  color: inherit;
-  font: inherit;
-}
-
-// Clip the line characters to the available width.
-.site-header .wrapper::after,
-.site-footer .wrapper::before,
-.page-content h2::after,
-hr::after {
-  content: "────────────────────────────────────────────────────────────────────────────────";
-  flex: 1;
-  overflow: hidden;
-  white-space: nowrap;
-  font-weight: normal;
-}
-
-// Clear floats and span the header and footer content width.
-.site-header .wrapper::after,
-.site-footer .wrapper::before {
+.post-link {
   display: block;
-  clear: both;
-  width: 100%;
 }
 
-// Match the bottom of the page to the space above the header.
-.site-footer {
-  border-top: none;
-  padding: 0 0 $half-line;
+.post-meta {
+  color: $muted-color;
 }
 
-// Let footer padding control the space below the contact details.
-.footer-col,
-.footer-col > :last-child {
-  margin-bottom: 0;
-}
-
-// Hide the repeated site title in the footer.
-.footer-heading {
-  display: none;
-}
-
-// Hide social icons while keeping their links.
-.site-footer .svg-icon {
-  display: none;
-}
-
-// Prefix the footer username with the github domain.
-.site-footer .username::before {
-  content: "github.com/";
-}
-
-// Divide the footer evenly between contact information and GitHub.
-@media screen and (min-width: 601px) {
-  .footer-col-1,
-  .footer-col-2 {
-    width: calc(50% - 15px);
-  }
-
-  .footer-col-2 {
-    text-align: right;
-  }
-
-  .footer-col-3 {
-    display: none;
-  }
+// Separate posts and their main sections by a full line.
+.post-list > li,
+.post-header,
+.post-content {
+  margin-bottom: 2 * $half-line;
 }
